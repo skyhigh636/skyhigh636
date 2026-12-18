@@ -12,6 +12,7 @@ I enjoy working on projects where I can combine software development, testing, p
 💻 C / C++
 🎯 C#
 🗄️ SQL
+Python
 LUA
 # Frameworks & Technologies
 ⚛️ React
@@ -41,4 +42,4 @@ Ngrok
 # Links to things I've published:
 - [Canvas Ruler](https://skyhigh636.itch.io/canvas-ruler)
 - [SpaceFight](https://skyhigh636.itch.io/spacefight) (abandoned)
-
+- [Minepiece Battle Talks](https://www.curseforge.com/minecraft/mc-mods/mine-piece-battle-talks)
